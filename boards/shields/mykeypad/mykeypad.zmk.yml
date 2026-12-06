@@ -3,6 +3,6 @@ id: mykeypad
 name: MyKeypad
 type: shield
 url: https://example.com
-requires: [seeeduino_xiao_ble]
+requires: [seeed_xiao]
 features:
   - keys

@@ -1,0 +1,6 @@
+if SHIELD_MYKEYPAD
+
+config ZMK_KEYBOARD_NAME
+	default "MyKeypad"
+
+endif

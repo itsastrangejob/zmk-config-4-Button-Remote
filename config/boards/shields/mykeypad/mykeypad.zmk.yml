@@ -1,6 +1,6 @@
 file_format: "1"
 id: mykeypad
-name: MyKeypad
+name: UltraLite BLE
 type: shield
 url: https://example.com
 requires: [seeed_xiao]

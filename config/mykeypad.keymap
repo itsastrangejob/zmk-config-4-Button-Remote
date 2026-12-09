@@ -11,6 +11,12 @@
 			key-positions = <0 3>;   // F17 + ESC
 			bindings = <&bt BT_CLR>;
 		};
+
+		combo_mute {
+			timeout-ms = <50>;
+			key-positions = <4 5>;   // Vol Down + Vol Up
+			bindings = <&kp C_MUTE>;
+		};
 	};
 
 	keymap {
@@ -18,7 +24,7 @@
 
 		default_layer {
 			bindings = <
-				&kp F17  &kp F18  &kp F19  &kp ESC
+				&kp F17  &kp F18  &kp F19  &kp ESC  &kp C_VOL_DN  &kp C_VOL_UP
 			>;
 		};
 	};
